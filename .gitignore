@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pth
+.ipynb_checkpoints/
+venv/
+myenv/
+.env

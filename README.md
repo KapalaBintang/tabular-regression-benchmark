@@ -165,8 +165,7 @@ The project also demonstrates the importance of:
 Clone the repository:
 
 ```bash
-git clone <repo-url>
-cd california-housing-regression
+git clone https://github.com/KapalaBintang/tabular-regression-benchmark.git
 ```
 
 Install dependencies:
